@@ -1,0 +1,8 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+pandas>=2.1.0
+numpy>=1.26.0
+scipy>=1.11.0
+plotly>=5.18.0
+requests>=2.31.0
+pypdf>=4.0.0
+arch>=6.3.0
